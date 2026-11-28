@@ -117,6 +117,14 @@ On first start the app creates two accounts:
 - Results are limited to the selected catalog subset (5,000 images). Commercial-scale performance is not assumed.
 - The SRGAN stage uses pretrained Real-ESRGAN weights; no GAN was trained from scratch.
 
+  ## Project Files & Dataset
+
+The complete project dataset, trained AI models, and generated output files are available on Google Drive.
+
+**[Access Project Files on Google Drive](https://drive.google.com/drive/folders/1c67toFuQHU_cScMrs-6IHJ6bl3LSCMBS?usp=sharing)**
+
+The source code and project notebook are available in this GitHub repository.
+
 ## Business rules covered
 
 | Rule | Where |
